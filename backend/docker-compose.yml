@@ -1,3 +1,4 @@
+
 services:
   postgres:
     image: postgres:17
@@ -17,5 +18,19 @@ services:
       timeout: 5s
       retries: 5
 
+  rabbitmq:
+    image: rabbitmq:4-management
+    container_name: skillproof-rabbitmq
+    restart: unless-stopped
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    environment:
+      RABBITMQ_DEFAULT_USER: skillproof
+      RABBITMQ_DEFAULT_PASS: skillproof_dev_password
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+
 volumes:
   postgres_data:
+  rabbitmq_data:
