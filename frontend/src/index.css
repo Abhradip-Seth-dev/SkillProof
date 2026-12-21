@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --color-primary: #1F4FD8;
   --color-on-primary: #FFFFFF;
@@ -85,6 +87,39 @@
   --radius-sm: 4px;
   --radius-md: 4px;
   --radius-lg: 4px;
+}
+
+:root.dark {
+  color-scheme: dark;
+
+  --color-primary: #4C7DF0;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #1A2744;
+  --color-on-primary-container: #C7D7FE;
+
+  --color-surface: #0F131A;
+  --color-surface-container-low: #151A23;
+  --color-surface-container: #1C2330;
+  --color-on-surface: #E6EAF2;
+  --color-on-surface-variant: #9AA4B2;
+
+  --color-outline: #556070;
+  --color-outline-variant: #2A3342;
+
+  --color-success: #34D399;
+  --color-on-success: #06281B;
+  --color-success-container: #0F2B20;
+  --color-on-success-container: #6EE7B7;
+
+  --color-error: #F87171;
+  --color-on-error: #2D0A0A;
+  --color-error-container: #2F1517;
+  --color-on-error-container: #FCA5A5;
+
+  --color-warning: #FBBF24;
+  --color-on-warning: #2A1B00;
+  --color-warning-container: #2E2208;
+  --color-on-warning-container: #FDE68A;
 }
 
 @layer base {

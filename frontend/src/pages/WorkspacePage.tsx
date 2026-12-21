@@ -9,6 +9,7 @@ import { TerminalPane } from '../components/ide/TerminalPane';
 import { publicApi, useApi } from '../lib/api';
 import { getSuggestedDependencies } from '../lib/dependencies';
 import { difficultyColorClass, formatDifficulty } from '../lib/format';
+import { useTheme } from '../lib/theme';
 import type {
   Challenge,
   FileContentResponse,
@@ -66,6 +67,7 @@ export function WorkspacePage() {
   const navigate = useNavigate();
   const { isSignedIn } = useAuth();
   const { request } = useApi();
+  const { theme } = useTheme();
 
   const [challenge, setChallenge] = useState<Challenge | null>(null);
   const [loading, setLoading] = useState(true);
@@ -668,6 +670,7 @@ export function WorkspacePage() {
                       <div className="flex-1 overflow-hidden">
                         <Editor
                           height="100%"
+                          theme={theme === 'dark' ? 'vs-dark' : 'light'}
                           language={detectMonacoLanguage(activePath)}
                           value={buffers[activePath] ?? ''}
                           onChange={(val) =>
