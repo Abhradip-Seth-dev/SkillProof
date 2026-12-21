@@ -174,3 +174,7 @@ poetry.toml
 pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/python
+
+# Keep frontend source lib directory tracked despite Python's lib/ rule
+!frontend/src/lib/
+!frontend/src/lib/**

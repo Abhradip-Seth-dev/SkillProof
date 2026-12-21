@@ -5,7 +5,9 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.config.permissons import require_admin
 from app.db.connection import get_db
+from app.models.models import ExecutionMode
 from app.schemas.challenges import (
+    ChallengeListResponse,
     ChallengeResponse,
     ChallengeUpdate,
     TestCaseCreate,
@@ -21,9 +23,12 @@ from app.services.challanges.challenges_service import (
 router = APIRouter(prefix="/api/v1/challenges", tags=["challanges"])
 
 
-@router.get("/")
+@router.get("/", response_model=ChallengeListResponse)
 async def list_challenges(
     difficulty: str | None = None,
+    category: str | None = None,
+    execution_mode: ExecutionMode | None = None,
+    search: str | None = None,
     page: int = Query(default=1, ge=1),
     limit: int = Query(default=10, ge=1, le=50),
     db: AsyncSession = Depends(get_db),
@@ -31,6 +36,9 @@ async def list_challenges(
     return await get_all_challenges(
         db=db,
         difficulty=difficulty,
+        category=category,
+        execution_mode=execution_mode,
+        search=search,
         page=page,
         limit=limit,
     )

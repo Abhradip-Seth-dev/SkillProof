@@ -1,0 +1,2638 @@
+[
+  {
+    "number": 1,
+    "title": "Two Sum",
+    "slug": "two-sum",
+    "difficulty": "EASY",
+    "category": "Arrays & Hashing",
+    "skills": [
+      "Arrays",
+      "Hashing"
+    ],
+    "description": "Find two distinct indices whose values add to a target. Return the indices in ascending order; exactly one pair exists.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant arrays & hashing technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "4 9\n2 7 11 15",
+        "expected_output": "0 1",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "title": "Best Time to Buy and Sell Stock",
+    "slug": "best-time-to-buy-and-sell-stock",
+    "difficulty": "EASY",
+    "category": "Arrays",
+    "skills": [
+      "Arrays"
+    ],
+    "description": "Choose one buy day before one sell day to maximize positive profit; return 0 if no profit is possible.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant arrays technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "7\n7 1 5 3 6 4",
+        "expected_output": "5",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "title": "Contains Duplicate",
+    "slug": "contains-duplicate",
+    "difficulty": "EASY",
+    "category": "Hashing",
+    "skills": [
+      "Hashing"
+    ],
+    "description": "Determine whether an integer array contains any value more than once. Print true or false.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant hashing technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "5\n1 2 3 1 5",
+        "expected_output": "true",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "title": "Product of Array Except Self",
+    "slug": "product-of-array-except-self",
+    "difficulty": "MEDIUM",
+    "category": "Arrays",
+    "skills": [
+      "Arrays"
+    ],
+    "description": "For each position, output the product of every other element without using division.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant arrays technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "4\n1 2 3 4",
+        "expected_output": "24 12 8 6",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "Move Zeroes",
+    "slug": "move-zeroes",
+    "difficulty": "EASY",
+    "category": "Arrays",
+    "skills": [
+      "Arrays"
+    ],
+    "description": "Move all zeroes to the end while preserving the relative order of non-zero values.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant arrays technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "5\n0 1 0 3 12",
+        "expected_output": "1 3 12 0 0",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "title": "Rotate Array",
+    "slug": "rotate-array",
+    "difficulty": "MEDIUM",
+    "category": "Arrays",
+    "skills": [
+      "Arrays"
+    ],
+    "description": "Rotate an array to the right by k positions. k may exceed the array length.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant arrays technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "7 3\n1 2 3 4 5 6 7",
+        "expected_output": "5 6 7 1 2 3 4",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "title": "Merge Sorted Arrays",
+    "slug": "merge-sorted-arrays",
+    "difficulty": "EASY",
+    "category": "Two Pointers",
+    "skills": [
+      "Two Pointers",
+      "Arrays"
+    ],
+    "description": "Merge two non-decreasing arrays into one non-decreasing array.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant two pointers technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3 3\n1 2 4\n1 3 4",
+        "expected_output": "1 1 2 3 4 4",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "title": "Remove Duplicates from Sorted Array",
+    "slug": "remove-duplicates-from-sorted-array",
+    "difficulty": "EASY",
+    "category": "Two Pointers",
+    "skills": [
+      "Two Pointers",
+      "Arrays"
+    ],
+    "description": "Remove duplicates in-place conceptually and print the unique values in sorted order.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant two pointers technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "6\n0 0 1 1 1 2",
+        "expected_output": "0 1 2",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "title": "Majority Element",
+    "slug": "majority-element",
+    "difficulty": "EASY",
+    "category": "Arrays",
+    "skills": [
+      "Arrays"
+    ],
+    "description": "Find the value appearing more than n/2 times. Such a value is guaranteed to exist.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant arrays technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "7\n2 2 1 1 1 2 2",
+        "expected_output": "2",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "title": "Missing Number",
+    "slug": "missing-number",
+    "difficulty": "EASY",
+    "category": "Arrays",
+    "skills": [
+      "Arrays"
+    ],
+    "description": "An array contains n distinct values from 0 through n with one missing. Find the missing value.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant arrays technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3\n3 0 1",
+        "expected_output": "2",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "title": "Find All Numbers Disappeared",
+    "slug": "find-all-numbers-disappeared",
+    "difficulty": "EASY",
+    "category": "Arrays",
+    "skills": [
+      "Arrays"
+    ],
+    "description": "Given n values in the range 1..n, output the values in that range absent from the array in ascending order.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant arrays technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "8\n4 3 2 7 8 2 3 1",
+        "expected_output": "5 6",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "title": "Subarray Sum Equals K",
+    "slug": "subarray-sum-equals-k",
+    "difficulty": "MEDIUM",
+    "category": "Prefix Sum",
+    "skills": [
+      "Prefix Sum",
+      "Arrays"
+    ],
+    "description": "Count contiguous subarrays whose sum equals k. Values may be negative.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant prefix sum technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3 2\n1 1 1",
+        "expected_output": "2",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "title": "Longest Consecutive Sequence",
+    "slug": "longest-consecutive-sequence",
+    "difficulty": "MEDIUM",
+    "category": "Hashing",
+    "skills": [
+      "Hashing"
+    ],
+    "description": "Return the length of the longest run of consecutive integer values, regardless of input order.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant hashing technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "6\n100 4 200 1 3 2",
+        "expected_output": "4",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "title": "3Sum",
+    "slug": "3sum",
+    "difficulty": "MEDIUM",
+    "category": "Two Pointers",
+    "skills": [
+      "Two Pointers",
+      "Arrays"
+    ],
+    "description": "Output unique triplets whose values sum to zero. Sort each triplet and output triplets lexicographically.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant two pointers technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "6\n-1 0 1 2 -1 -4",
+        "expected_output": "-1 -1 2\n-1 0 1",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 15,
+    "title": "Container With Most Water",
+    "slug": "container-with-most-water",
+    "difficulty": "MEDIUM",
+    "category": "Two Pointers",
+    "skills": [
+      "Two Pointers",
+      "Arrays"
+    ],
+    "description": "Choose two vertical lines to maximize the water area between them.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant two pointers technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "9\n1 8 6 2 5 4 8 3 7",
+        "expected_output": "49",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 16,
+    "title": "Trapping Rain Water",
+    "slug": "trapping-rain-water",
+    "difficulty": "HARD",
+    "category": "Two Pointers",
+    "skills": [
+      "Two Pointers",
+      "Arrays"
+    ],
+    "description": "Given non-negative bar heights, calculate how many units of rain water can be trapped.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "Input size may be large enough to require an optimized algorithm. Avoid brute-force approaches unless the constraints make them feasible.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant two pointers technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "12\n0 1 0 2 1 0 1 3 2 1 2 1",
+        "expected_output": "6",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 17,
+    "title": "Valid Anagram",
+    "slug": "valid-anagram",
+    "difficulty": "EASY",
+    "category": "Strings & Hashing",
+    "skills": [
+      "Strings",
+      "Hashing"
+    ],
+    "description": "Determine whether two lowercase strings contain the same characters with the same frequencies.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant strings & hashing technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "anagram nagaram",
+        "expected_output": "true",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 18,
+    "title": "Group Anagrams",
+    "slug": "group-anagrams",
+    "difficulty": "MEDIUM",
+    "category": "Strings & Hashing",
+    "skills": [
+      "Strings",
+      "Hashing"
+    ],
+    "description": "Group words that are anagrams. Sort words within each group and groups by their first word.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant strings & hashing technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "6\neat tea tan ate nat bat",
+        "expected_output": "ate eat tea\nbat\nnat tan",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 19,
+    "title": "Longest Substring Without Repeating Characters",
+    "slug": "longest-substring-without-repeating-characters",
+    "difficulty": "MEDIUM",
+    "category": "Sliding Window",
+    "skills": [
+      "Sliding Window",
+      "Strings"
+    ],
+    "description": "Find the length of the longest substring containing no repeated characters.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant sliding window technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "abcabcbb",
+        "expected_output": "3",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 20,
+    "title": "Longest Palindromic Substring",
+    "slug": "longest-palindromic-substring",
+    "difficulty": "MEDIUM",
+    "category": "Strings",
+    "skills": [
+      "Strings"
+    ],
+    "description": "Return the longest palindromic substring; if tied, return the earliest one.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant strings technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "babad",
+        "expected_output": "bab",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 21,
+    "title": "String Compression",
+    "slug": "string-compression",
+    "difficulty": "MEDIUM",
+    "category": "Strings",
+    "skills": [
+      "Strings"
+    ],
+    "description": "Compress consecutive repeated characters as character followed by count; return compressed form only if shorter, otherwise original.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant strings technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "aabcccccaaa",
+        "expected_output": "a2b1c5a3",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 22,
+    "title": "Implement strStr",
+    "slug": "implement-strstr",
+    "difficulty": "EASY",
+    "category": "Strings",
+    "skills": [
+      "Strings"
+    ],
+    "description": "Return the first index of a pattern in a text, or -1 if it does not occur.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant strings technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "hello ll",
+        "expected_output": "2",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 23,
+    "title": "Minimum Window Substring",
+    "slug": "minimum-window-substring",
+    "difficulty": "HARD",
+    "category": "Sliding Window",
+    "skills": [
+      "Sliding Window",
+      "Strings"
+    ],
+    "description": "Find the shortest substring of s containing every character of t with multiplicity; output empty string if impossible.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "Input size may be large enough to require an optimized algorithm. Avoid brute-force approaches unless the constraints make them feasible.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant sliding window technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "ADOBECODEBANC ABC",
+        "expected_output": "BANC",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 24,
+    "title": "Encode and Decode Strings",
+    "slug": "encode-and-decode-strings",
+    "difficulty": "MEDIUM",
+    "category": "Strings",
+    "skills": [
+      "Strings"
+    ],
+    "description": "Encode a list of strings into one unambiguous string and decode it back. For this challenge, output each decoded string on its own line; input begins with count.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant strings technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3\nhello\nworld\nskillproof",
+        "expected_output": "hello\nworld\nskillproof",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 25,
+    "title": "Longest Common Prefix",
+    "slug": "longest-common-prefix",
+    "difficulty": "EASY",
+    "category": "Strings",
+    "skills": [
+      "Strings"
+    ],
+    "description": "Return the longest common prefix of all input words; print an empty line if none.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant strings technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3\nflower flow flight",
+        "expected_output": "fl",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 26,
+    "title": "Roman to Integer",
+    "slug": "roman-to-integer",
+    "difficulty": "EASY",
+    "category": "Strings",
+    "skills": [
+      "Strings"
+    ],
+    "description": "Convert a valid Roman numeral to its integer value.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant strings technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "MCMXCIV",
+        "expected_output": "1994",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 27,
+    "title": "Valid Parentheses",
+    "slug": "valid-parentheses",
+    "difficulty": "EASY",
+    "category": "Stack",
+    "skills": [
+      "Stack"
+    ],
+    "description": "Determine whether brackets (), [] and {} are correctly nested and matched.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant stack technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "{[()]}",
+        "expected_output": "true",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 28,
+    "title": "Min Stack",
+    "slug": "min-stack",
+    "difficulty": "MEDIUM",
+    "category": "Stack",
+    "skills": [
+      "Stack"
+    ],
+    "description": "Process push x, pop, top and getMin operations. Print outputs for top/getMin operations.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant stack technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "8\npush 3\npush 5\ngetMin\npush 2\ngetMin\npop\ntop\ngetMin",
+        "expected_output": "3\n2\n3\n3",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 29,
+    "title": "Evaluate Reverse Polish Notation",
+    "slug": "evaluate-reverse-polish-notation",
+    "difficulty": "MEDIUM",
+    "category": "Stack",
+    "skills": [
+      "Stack"
+    ],
+    "description": "Evaluate a valid postfix expression containing integers and +, -, *, /. Division truncates toward zero.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant stack technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "5\n2 1 + 3 *",
+        "expected_output": "9",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 30,
+    "title": "Daily Temperatures",
+    "slug": "daily-temperatures",
+    "difficulty": "MEDIUM",
+    "category": "Monotonic Stack",
+    "skills": [
+      "Stack",
+      "Monotonic Stack"
+    ],
+    "description": "For each day, output how many days until a warmer temperature, or 0 if none.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant monotonic stack technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "8\n73 74 75 71 69 72 76 73",
+        "expected_output": "1 1 4 2 1 1 0 0",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 31,
+    "title": "Next Greater Element",
+    "slug": "next-greater-element",
+    "difficulty": "EASY",
+    "category": "Stack",
+    "skills": [
+      "Stack"
+    ],
+    "description": "For each array value, find the first greater value to its right, or -1.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant stack technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "5\n2 1 2 4 3",
+        "expected_output": "4 2 4 -1 -1",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 32,
+    "title": "Largest Rectangle in Histogram",
+    "slug": "largest-rectangle-in-histogram",
+    "difficulty": "HARD",
+    "category": "Monotonic Stack",
+    "skills": [
+      "Stack",
+      "Monotonic Stack"
+    ],
+    "description": "Find the largest rectangle area that can be formed from adjacent histogram bars.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "Input size may be large enough to require an optimized algorithm. Avoid brute-force approaches unless the constraints make them feasible.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant monotonic stack technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "6\n2 1 5 6 2 3",
+        "expected_output": "10",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 33,
+    "title": "Implement Queue Using Stacks",
+    "slug": "implement-queue-using-stacks",
+    "difficulty": "EASY",
+    "category": "Stack",
+    "skills": [
+      "Stack"
+    ],
+    "description": "Process push, pop, peek and empty operations using queue semantics; print results for pop/peek/empty.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant stack technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "7\npush 1\npush 2\npeek\npop\nempty\npush 3\npop",
+        "expected_output": "1\n1\nfalse\n2",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 34,
+    "title": "Binary Search",
+    "slug": "binary-search",
+    "difficulty": "EASY",
+    "category": "Binary Search",
+    "skills": [
+      "Binary Search"
+    ],
+    "description": "Find target in a sorted array and return its index, or -1.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant binary search technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "6 9\n-1 0 3 5 9 12",
+        "expected_output": "4",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 35,
+    "title": "Search Insert Position",
+    "slug": "search-insert-position",
+    "difficulty": "EASY",
+    "category": "Binary Search",
+    "skills": [
+      "Binary Search"
+    ],
+    "description": "Return the index where target exists or should be inserted to keep the array sorted.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant binary search technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "4 2\n1 3 5 6",
+        "expected_output": "1",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 36,
+    "title": "Find Minimum in Rotated Sorted Array",
+    "slug": "find-minimum-in-rotated-sorted-array",
+    "difficulty": "MEDIUM",
+    "category": "Binary Search",
+    "skills": [
+      "Binary Search"
+    ],
+    "description": "Find the minimum in a rotated strictly increasing array.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant binary search technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "7\n4 5 6 7 0 1 2",
+        "expected_output": "0",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 37,
+    "title": "Search in Rotated Sorted Array",
+    "slug": "search-in-rotated-sorted-array",
+    "difficulty": "MEDIUM",
+    "category": "Binary Search",
+    "skills": [
+      "Binary Search"
+    ],
+    "description": "Find target in a rotated strictly increasing array and return its index, or -1.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant binary search technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "7 0\n4 5 6 7 0 1 2",
+        "expected_output": "4",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 38,
+    "title": "Find First and Last Position",
+    "slug": "find-first-and-last-position",
+    "difficulty": "MEDIUM",
+    "category": "Binary Search",
+    "skills": [
+      "Binary Search"
+    ],
+    "description": "Return the first and last index of target in a sorted array, or -1 -1.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant binary search technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "6 8\n5 7 7 8 8 10",
+        "expected_output": "3 4",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 39,
+    "title": "Median of Two Sorted Arrays",
+    "slug": "median-of-two-sorted-arrays",
+    "difficulty": "HARD",
+    "category": "Binary Search",
+    "skills": [
+      "Binary Search"
+    ],
+    "description": "Find the median of two sorted arrays. Print the result with one decimal place.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "Input size may be large enough to require an optimized algorithm. Avoid brute-force approaches unless the constraints make them feasible.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant binary search technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "2 1\n1 3\n2",
+        "expected_output": "2.0",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 40,
+    "title": "Koko Eating Bananas",
+    "slug": "koko-eating-bananas",
+    "difficulty": "MEDIUM",
+    "category": "Binary Search",
+    "skills": [
+      "Binary Search"
+    ],
+    "description": "Find the minimum integer eating speed that finishes all piles within h hours.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant binary search technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "4 8\n3 6 7 11",
+        "expected_output": "4",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 41,
+    "title": "Reverse Linked List",
+    "slug": "reverse-linked-list",
+    "difficulty": "EASY",
+    "category": "Linked Lists",
+    "skills": [
+      "Linked Lists"
+    ],
+    "description": "Reverse a singly linked list and print its values.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant linked lists technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "5\n1 2 3 4 5",
+        "expected_output": "5 4 3 2 1",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 42,
+    "title": "Merge Two Sorted Linked Lists",
+    "slug": "merge-two-sorted-linked-lists",
+    "difficulty": "EASY",
+    "category": "Linked Lists",
+    "skills": [
+      "Linked Lists"
+    ],
+    "description": "Merge two sorted linked lists and print the merged values.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant linked lists technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3 3\n1 2 4\n1 3 4",
+        "expected_output": "1 1 2 3 4 4",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 43,
+    "title": "Linked List Cycle",
+    "slug": "linked-list-cycle",
+    "difficulty": "EASY",
+    "category": "Linked Lists",
+    "skills": [
+      "Linked Lists"
+    ],
+    "description": "Given node values and a cycle-entry index (-1 for no cycle), determine whether a cycle exists.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant linked lists technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "4 1\n3 2 0 -4",
+        "expected_output": "true",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 44,
+    "title": "Remove Nth Node From End",
+    "slug": "remove-nth-node-from-end",
+    "difficulty": "MEDIUM",
+    "category": "Linked Lists",
+    "skills": [
+      "Linked Lists"
+    ],
+    "description": "Remove the nth node from the end of a linked list and print remaining values.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant linked lists technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "5 2\n1 2 3 4 5",
+        "expected_output": "1 2 3 5",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 45,
+    "title": "Reorder List",
+    "slug": "reorder-list",
+    "difficulty": "MEDIUM",
+    "category": "Linked Lists",
+    "skills": [
+      "Linked Lists"
+    ],
+    "description": "Reorder nodes as first, last, second, second-last and so on.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant linked lists technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "5\n1 2 3 4 5",
+        "expected_output": "1 5 2 4 3",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 46,
+    "title": "Add Two Numbers",
+    "slug": "add-two-numbers",
+    "difficulty": "MEDIUM",
+    "category": "Linked Lists",
+    "skills": [
+      "Linked Lists"
+    ],
+    "description": "Two linked lists represent reversed digits of non-negative integers. Add them and output reversed result digits.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant linked lists technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3 3\n2 4 3\n5 6 4",
+        "expected_output": "7 0 8",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 47,
+    "title": "Maximum Depth of Binary Tree",
+    "slug": "maximum-depth-of-binary-tree",
+    "difficulty": "EASY",
+    "category": "Trees",
+    "skills": [
+      "Trees",
+      "Tree Traversal"
+    ],
+    "description": "Given a binary tree in level-order form with null represented by #, return its maximum depth.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant trees technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "7\n3 9 20 # # 15 7",
+        "expected_output": "3",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 48,
+    "title": "Invert Binary Tree",
+    "slug": "invert-binary-tree",
+    "difficulty": "EASY",
+    "category": "Trees",
+    "skills": [
+      "Trees",
+      "Tree Traversal"
+    ],
+    "description": "Invert a binary tree by swapping left and right children at every node; output level order, omitting trailing nulls.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant trees technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "7\n4 2 7 1 3 6 9",
+        "expected_output": "4 7 2 9 6 3 1",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 49,
+    "title": "Same Tree",
+    "slug": "same-tree",
+    "difficulty": "EASY",
+    "category": "Trees",
+    "skills": [
+      "Trees",
+      "Tree Traversal"
+    ],
+    "description": "Determine whether two binary trees have identical structure and values. Trees use level-order tokens with # for null.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant trees technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3\n1 2 3\n1 2 3",
+        "expected_output": "true",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 50,
+    "title": "Validate Binary Search Tree",
+    "slug": "validate-binary-search-tree",
+    "difficulty": "MEDIUM",
+    "category": "Trees",
+    "skills": [
+      "Trees",
+      "Tree Traversal"
+    ],
+    "description": "Determine whether a binary tree is a valid strict binary search tree.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant trees technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "7\n2 1 3 # # # #",
+        "expected_output": "true",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 51,
+    "title": "Level Order Traversal",
+    "slug": "level-order-traversal",
+    "difficulty": "MEDIUM",
+    "category": "Trees",
+    "skills": [
+      "Trees",
+      "Tree Traversal"
+    ],
+    "description": "Return each binary tree level on a separate line, left to right.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant trees technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "7\n3 9 20 # # 15 7",
+        "expected_output": "3\n9 20\n15 7",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 52,
+    "title": "Kth Smallest in BST",
+    "slug": "kth-smallest-in-bst",
+    "difficulty": "MEDIUM",
+    "category": "Trees",
+    "skills": [
+      "Trees",
+      "Tree Traversal"
+    ],
+    "description": "Find the kth smallest value in a valid BST.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant trees technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "7 3\n5 3 6 2 4 # #",
+        "expected_output": "3",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 53,
+    "title": "Lowest Common Ancestor in BST",
+    "slug": "lowest-common-ancestor-in-bst",
+    "difficulty": "MEDIUM",
+    "category": "Trees",
+    "skills": [
+      "Trees",
+      "Tree Traversal"
+    ],
+    "description": "Given a BST and two existing node values p and q, return their lowest common ancestor value.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant trees technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "7 2 8\n6 2 8 0 4 7 9",
+        "expected_output": "6",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 54,
+    "title": "Diameter of Binary Tree",
+    "slug": "diameter-of-binary-tree",
+    "difficulty": "EASY",
+    "category": "Trees",
+    "skills": [
+      "Trees",
+      "Tree Traversal"
+    ],
+    "description": "Return the number of edges on the longest path between any two nodes.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant trees technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "5\n1 2 3 4 5",
+        "expected_output": "3",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 55,
+    "title": "Balanced Binary Tree",
+    "slug": "balanced-binary-tree",
+    "difficulty": "EASY",
+    "category": "Trees",
+    "skills": [
+      "Trees",
+      "Tree Traversal"
+    ],
+    "description": "Determine whether every node's left and right subtree heights differ by at most one.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant trees technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "7\n3 9 20 # # 15 7",
+        "expected_output": "true",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 56,
+    "title": "Number of Islands",
+    "slug": "number-of-islands",
+    "difficulty": "MEDIUM",
+    "category": "Graphs",
+    "skills": [
+      "Graphs",
+      "Graph Traversal"
+    ],
+    "description": "Count connected groups of '1' cells in a grid using four-directional adjacency.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant graphs technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "4 5\n11110\n11010\n11000\n00000",
+        "expected_output": "1",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 57,
+    "title": "Clone Graph",
+    "slug": "clone-graph",
+    "difficulty": "MEDIUM",
+    "category": "Graphs",
+    "skills": [
+      "Graphs",
+      "Graph Traversal"
+    ],
+    "description": "Given an undirected graph as adjacency lists, output the adjacency list of a deep clone in node order.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant graphs technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "4\n2 4\n1 3\n2 4\n1 3",
+        "expected_output": "1: 2 4\n2: 1 3\n3: 2 4\n4: 1 3",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 58,
+    "title": "Course Schedule",
+    "slug": "course-schedule",
+    "difficulty": "MEDIUM",
+    "category": "Graphs",
+    "skills": [
+      "Graphs",
+      "Graph Traversal"
+    ],
+    "description": "Given course prerequisites, determine whether all courses can be completed (whether the directed graph is acyclic).\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant graphs technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "2 1\n1 0",
+        "expected_output": "true",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 59,
+    "title": "Course Schedule II",
+    "slug": "course-schedule-ii",
+    "difficulty": "MEDIUM",
+    "category": "Graphs",
+    "skills": [
+      "Graphs",
+      "Graph Traversal"
+    ],
+    "description": "Return one valid topological ordering of courses, or an empty line if impossible. Use the smallest available course first.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant graphs technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "4 4\n1 0\n2 0\n3 1\n3 2",
+        "expected_output": "0 1 2 3",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 60,
+    "title": "Rotting Oranges",
+    "slug": "rotting-oranges",
+    "difficulty": "MEDIUM",
+    "category": "BFS",
+    "skills": [
+      "Graphs",
+      "BFS"
+    ],
+    "description": "Return minutes until all fresh oranges rot, or -1 if some can never rot.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant bfs technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3 3\n2 1 1\n1 1 0\n0 1 1",
+        "expected_output": "4",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 61,
+    "title": "Pacific Atlantic Water Flow",
+    "slug": "pacific-atlantic-water-flow",
+    "difficulty": "MEDIUM",
+    "category": "Graphs",
+    "skills": [
+      "Graphs",
+      "Graph Traversal"
+    ],
+    "description": "Output grid coordinates that can reach both oceans, sorted by row then column.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant graphs technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "5 5\n1 2 2 3 5\n3 2 3 4 4\n2 4 5 3 1\n6 7 1 4 5\n5 1 1 2 4",
+        "expected_output": "0 4\n1 3\n1 4\n2 2\n3 0\n3 1\n4 0",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 62,
+    "title": "Word Ladder",
+    "slug": "word-ladder",
+    "difficulty": "HARD",
+    "category": "BFS",
+    "skills": [
+      "Graphs",
+      "BFS"
+    ],
+    "description": "Find the shortest number of words in a transformation from begin to end, changing one letter at a time and using only dictionary words.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "Input size may be large enough to require an optimized algorithm. Avoid brute-force approaches unless the constraints make them feasible.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant bfs technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "hit cog 6\nhot dot dog lot log cog",
+        "expected_output": "5",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 63,
+    "title": "Network Delay Time",
+    "slug": "network-delay-time",
+    "difficulty": "MEDIUM",
+    "category": "Dijkstra",
+    "skills": [
+      "Graphs",
+      "Shortest Path"
+    ],
+    "description": "Find the time for a signal from source k to reach all nodes in a directed weighted graph, or -1 if impossible.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant dijkstra technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "4 3 2\n2 1 1\n2 3 1\n3 4 1",
+        "expected_output": "2",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 64,
+    "title": "Cheapest Flights Within K Stops",
+    "slug": "cheapest-flights-within-k-stops",
+    "difficulty": "MEDIUM",
+    "category": "Graphs",
+    "skills": [
+      "Graphs",
+      "Graph Traversal"
+    ],
+    "description": "Find the cheapest price from src to dst using at most k stops, or -1.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant graphs technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "4 5 0 3 1\n0 1 100\n1 2 100\n2 3 100\n0 2 500\n0 3 700",
+        "expected_output": "600",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 65,
+    "title": "Maximum Subarray",
+    "slug": "maximum-subarray",
+    "difficulty": "MEDIUM",
+    "category": "Dynamic Programming",
+    "skills": [
+      "Dynamic Programming"
+    ],
+    "description": "Find the maximum sum of a non-empty contiguous subarray.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant dynamic programming technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "9\n-2 1 -3 4 -1 2 1 -5 4",
+        "expected_output": "6",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 66,
+    "title": "Maximum Product Subarray",
+    "slug": "maximum-product-subarray",
+    "difficulty": "MEDIUM",
+    "category": "Dynamic Programming",
+    "skills": [
+      "Dynamic Programming"
+    ],
+    "description": "Find the maximum product of a non-empty contiguous subarray.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant dynamic programming technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "4\n2 3 -2 4",
+        "expected_output": "6",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 67,
+    "title": "Climbing Stairs",
+    "slug": "climbing-stairs",
+    "difficulty": "EASY",
+    "category": "Dynamic Programming",
+    "skills": [
+      "Dynamic Programming"
+    ],
+    "description": "Count distinct ways to climb n stairs taking either one or two steps.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant dynamic programming technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "5",
+        "expected_output": "8",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 68,
+    "title": "House Robber",
+    "slug": "house-robber",
+    "difficulty": "MEDIUM",
+    "category": "Dynamic Programming",
+    "skills": [
+      "Dynamic Programming"
+    ],
+    "description": "Choose non-adjacent houses to maximize total money.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant dynamic programming technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "4\n1 2 3 1",
+        "expected_output": "4",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 69,
+    "title": "House Robber II",
+    "slug": "house-robber-ii",
+    "difficulty": "MEDIUM",
+    "category": "Dynamic Programming",
+    "skills": [
+      "Dynamic Programming"
+    ],
+    "description": "Houses form a circle; choose non-adjacent houses to maximize money.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant dynamic programming technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "4\n2 3 2 3",
+        "expected_output": "6",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 70,
+    "title": "Coin Change",
+    "slug": "coin-change",
+    "difficulty": "MEDIUM",
+    "category": "Dynamic Programming",
+    "skills": [
+      "Dynamic Programming"
+    ],
+    "description": "Find the minimum number of coins needed to make amount, or -1 if impossible.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant dynamic programming technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3 11\n1 2 5",
+        "expected_output": "3",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 71,
+    "title": "Coin Change II",
+    "slug": "coin-change-ii",
+    "difficulty": "MEDIUM",
+    "category": "Dynamic Programming",
+    "skills": [
+      "Dynamic Programming"
+    ],
+    "description": "Count combinations (order does not matter) that make amount using unlimited coins.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant dynamic programming technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3 5\n1 2 5",
+        "expected_output": "4",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 72,
+    "title": "Longest Increasing Subsequence",
+    "slug": "longest-increasing-subsequence",
+    "difficulty": "MEDIUM",
+    "category": "Dynamic Programming",
+    "skills": [
+      "Dynamic Programming"
+    ],
+    "description": "Find the length of the longest strictly increasing subsequence.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant dynamic programming technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "8\n10 9 2 5 3 7 101 18",
+        "expected_output": "4",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 73,
+    "title": "Longest Common Subsequence",
+    "slug": "longest-common-subsequence",
+    "difficulty": "MEDIUM",
+    "category": "Dynamic Programming",
+    "skills": [
+      "Dynamic Programming"
+    ],
+    "description": "Find the length of the longest common subsequence of two strings.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant dynamic programming technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "abcde ace",
+        "expected_output": "3",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 74,
+    "title": "Word Break",
+    "slug": "word-break",
+    "difficulty": "MEDIUM",
+    "category": "Dynamic Programming",
+    "skills": [
+      "Dynamic Programming"
+    ],
+    "description": "Determine whether a string can be segmented into dictionary words; each dictionary word may be reused.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant dynamic programming technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "leetcode 2\nleet code",
+        "expected_output": "true",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 75,
+    "title": "Unique Paths",
+    "slug": "unique-paths",
+    "difficulty": "MEDIUM",
+    "category": "Dynamic Programming",
+    "skills": [
+      "Dynamic Programming"
+    ],
+    "description": "Count paths from top-left to bottom-right of an m by n grid moving only right or down.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant dynamic programming technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3 7",
+        "expected_output": "28",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 76,
+    "title": "Minimum Path Sum",
+    "slug": "minimum-path-sum",
+    "difficulty": "MEDIUM",
+    "category": "Dynamic Programming",
+    "skills": [
+      "Dynamic Programming"
+    ],
+    "description": "Find the minimum sum path from top-left to bottom-right moving only right or down.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant dynamic programming technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3 3\n1 3 1\n1 5 1\n4 2 1",
+        "expected_output": "7",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 77,
+    "title": "Decode Ways",
+    "slug": "decode-ways",
+    "difficulty": "MEDIUM",
+    "category": "Dynamic Programming",
+    "skills": [
+      "Dynamic Programming"
+    ],
+    "description": "Count ways to decode a digit string using 1=A through 26=Z; strings with invalid leading zeroes have zero ways.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant dynamic programming technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "226",
+        "expected_output": "3",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 78,
+    "title": "Jump Game",
+    "slug": "jump-game",
+    "difficulty": "MEDIUM",
+    "category": "Greedy",
+    "skills": [
+      "Greedy"
+    ],
+    "description": "Determine whether the last index is reachable when each value is the maximum forward jump length.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant greedy technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "5\n2 3 1 1 4",
+        "expected_output": "true",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 79,
+    "title": "Jump Game II",
+    "slug": "jump-game-ii",
+    "difficulty": "MEDIUM",
+    "category": "Greedy",
+    "skills": [
+      "Greedy"
+    ],
+    "description": "Find the minimum number of jumps to reach the last index; reachability is guaranteed.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant greedy technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "5\n2 3 1 1 4",
+        "expected_output": "2",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 80,
+    "title": "Gas Station",
+    "slug": "gas-station",
+    "difficulty": "MEDIUM",
+    "category": "Greedy",
+    "skills": [
+      "Greedy"
+    ],
+    "description": "Find the starting station index to complete a circular route, or -1 if impossible. A solution is unique if it exists.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant greedy technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "5\n1 2 3 4 5\n3 4 5 1 2",
+        "expected_output": "3",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 81,
+    "title": "Candy",
+    "slug": "candy",
+    "difficulty": "HARD",
+    "category": "Greedy",
+    "skills": [
+      "Greedy"
+    ],
+    "description": "Give each child at least one candy; children with higher ratings than adjacent children must get more. Minimize total candies.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "Input size may be large enough to require an optimized algorithm. Avoid brute-force approaches unless the constraints make them feasible.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant greedy technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3\n1 0 2",
+        "expected_output": "5",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 82,
+    "title": "Assign Cookies",
+    "slug": "assign-cookies",
+    "difficulty": "EASY",
+    "category": "Greedy",
+    "skills": [
+      "Greedy"
+    ],
+    "description": "Maximize number of content children by assigning each child at most one cookie with sufficient size.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant greedy technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3 2\n1 2 3\n1 1",
+        "expected_output": "1",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 83,
+    "title": "Meeting Rooms",
+    "slug": "meeting-rooms",
+    "difficulty": "EASY",
+    "category": "Intervals",
+    "skills": [
+      "Intervals",
+      "Greedy"
+    ],
+    "description": "Determine whether a person can attend all meetings without overlap. Intervals are [start,end).\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant intervals technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3\n0 30\n5 10\n15 20",
+        "expected_output": "false",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 84,
+    "title": "Merge Intervals",
+    "slug": "merge-intervals",
+    "difficulty": "MEDIUM",
+    "category": "Intervals",
+    "skills": [
+      "Intervals",
+      "Greedy"
+    ],
+    "description": "Merge all overlapping intervals and output them sorted by start time.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant intervals technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "4\n1 3\n2 6\n8 10\n15 18",
+        "expected_output": "1 6\n8 10\n15 18",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 85,
+    "title": "Insert Interval",
+    "slug": "insert-interval",
+    "difficulty": "MEDIUM",
+    "category": "Intervals",
+    "skills": [
+      "Intervals",
+      "Greedy"
+    ],
+    "description": "Insert a non-overlapping interval into sorted non-overlapping intervals and merge if needed.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant intervals technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3\n1 2\n3 5\n6 7\n4 8",
+        "expected_output": "1 2\n3 8",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 86,
+    "title": "Non-overlapping Intervals",
+    "slug": "non-overlapping-intervals",
+    "difficulty": "MEDIUM",
+    "category": "Greedy",
+    "skills": [
+      "Greedy"
+    ],
+    "description": "Return the minimum number of intervals to remove so remaining intervals do not overlap.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant greedy technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "4\n1 2\n2 3\n3 4\n1 3",
+        "expected_output": "1",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 87,
+    "title": "Task Scheduler",
+    "slug": "task-scheduler",
+    "difficulty": "MEDIUM",
+    "category": "Greedy",
+    "skills": [
+      "Greedy"
+    ],
+    "description": "Given uppercase task labels and cooldown n, find the minimum CPU slots needed so identical tasks are separated by at least n slots.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant greedy technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "6 2\nA A A B B B",
+        "expected_output": "8",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 88,
+    "title": "Top K Frequent Elements",
+    "slug": "top-k-frequent-elements",
+    "difficulty": "MEDIUM",
+    "category": "Heap & Hashing",
+    "skills": [
+      "Heap",
+      "Hashing"
+    ],
+    "description": "Return the k most frequent values, ordered by descending frequency then ascending value.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant heap & hashing technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "6 2\n1 1 1 2 2 3",
+        "expected_output": "1 2",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 89,
+    "title": "Kth Largest Element",
+    "slug": "kth-largest-element",
+    "difficulty": "MEDIUM",
+    "category": "Heap",
+    "skills": [
+      "Heap"
+    ],
+    "description": "Find the kth largest element in an unsorted array; duplicates count separately.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant heap technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "6 2\n3 2 1 5 6 4",
+        "expected_output": "5",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 90,
+    "title": "Find Median from Data Stream",
+    "slug": "find-median-from-data-stream",
+    "difficulty": "HARD",
+    "category": "Two Heaps",
+    "skills": [
+      "Heap",
+      "Streaming"
+    ],
+    "description": "Process add x and median operations; print the median after each median command to one decimal place.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "Input size may be large enough to require an optimized algorithm. Avoid brute-force approaches unless the constraints make them feasible.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant two heaps technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "6\nadd 1\nadd 2\nmedian\nadd 3\nmedian\nmedian",
+        "expected_output": "1.5\n2.0\n2.0",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 91,
+    "title": "Single Number",
+    "slug": "single-number",
+    "difficulty": "EASY",
+    "category": "Bit Manipulation",
+    "skills": [
+      "Bit Manipulation"
+    ],
+    "description": "Every value appears twice except one. Find the value appearing once.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant bit manipulation technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "5\n4 1 2 1 2",
+        "expected_output": "4",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 92,
+    "title": "Number of 1 Bits",
+    "slug": "number-of-1-bits",
+    "difficulty": "EASY",
+    "category": "Bit Manipulation",
+    "skills": [
+      "Bit Manipulation"
+    ],
+    "description": "Count set bits in the non-negative integer's binary representation.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant bit manipulation technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "11",
+        "expected_output": "3",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 93,
+    "title": "Reverse Bits",
+    "slug": "reverse-bits",
+    "difficulty": "EASY",
+    "category": "Bit Manipulation",
+    "skills": [
+      "Bit Manipulation"
+    ],
+    "description": "Reverse all 32 bits of an unsigned 32-bit integer and output the resulting unsigned integer.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant bit manipulation technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "43261596",
+        "expected_output": "964176192",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 94,
+    "title": "Power of Two",
+    "slug": "power-of-two",
+    "difficulty": "EASY",
+    "category": "Bit Manipulation",
+    "skills": [
+      "Bit Manipulation"
+    ],
+    "description": "Determine whether n is a positive power of two.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant bit manipulation technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "16",
+        "expected_output": "true",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 95,
+    "title": "Palindrome Number",
+    "slug": "palindrome-number",
+    "difficulty": "EASY",
+    "category": "Math",
+    "skills": [
+      "Math"
+    ],
+    "description": "Determine whether a non-negative integer reads the same forward and backward.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^4; values fit in signed 32-bit integers unless the statement specifies strings or a matrix.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant math technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "121",
+        "expected_output": "true",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 96,
+    "title": "Pow(x, n)",
+    "slug": "pow-x-n",
+    "difficulty": "MEDIUM",
+    "category": "Binary Exponentiation",
+    "skills": [
+      "Binary Exponentiation"
+    ],
+    "description": "Compute x raised to integer n efficiently, including negative exponents.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant binary exponentiation technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "2 -3",
+        "expected_output": "0.125000",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 97,
+    "title": "Generate Parentheses",
+    "slug": "generate-parentheses",
+    "difficulty": "MEDIUM",
+    "category": "Backtracking",
+    "skills": [
+      "Backtracking"
+    ],
+    "description": "Generate all well-formed strings containing n pairs of parentheses, in lexicographic order.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant backtracking technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3",
+        "expected_output": "((()))\n(()())\n(())()\n()(())\n()()()",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 98,
+    "title": "Subsets",
+    "slug": "subsets",
+    "difficulty": "MEDIUM",
+    "category": "Backtracking",
+    "skills": [
+      "Backtracking"
+    ],
+    "description": "Output all subsets of a distinct integer array. Sort values in each subset; output subsets by size then lexicographically.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant backtracking technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3\n1 2 3",
+        "expected_output": "[]\n[1]\n[2]\n[3]\n[1,2]\n[1,3]\n[2,3]\n[1,2,3]",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 99,
+    "title": "Permutations",
+    "slug": "permutations",
+    "difficulty": "MEDIUM",
+    "category": "Backtracking",
+    "skills": [
+      "Backtracking"
+    ],
+    "description": "Output all permutations of distinct values in lexicographic order.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant backtracking technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "3\n1 2 3",
+        "expected_output": "1 2 3\n1 3 2\n2 1 3\n2 3 1\n3 1 2\n3 2 1",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  },
+  {
+    "number": 100,
+    "title": "Combination Sum",
+    "slug": "combination-sum",
+    "difficulty": "MEDIUM",
+    "category": "Backtracking",
+    "skills": [
+      "Backtracking"
+    ],
+    "description": "Find unique combinations summing to target; each candidate may be reused. Output combinations sorted lexicographically.\n\nInput is provided through standard input in the format shown below. Print only the requested result to standard output. Follow the stated ordering and tie-breaking rules.",
+    "constraints": "1 <= n <= 10^5 where applicable; values fit in signed 32-bit integers unless the statement specifies otherwise. Aim for an efficient algorithm.",
+    "input_format": "Read the values from standard input in the order shown in the sample input. The first line may contain counts/parameters; subsequent lines contain the data. Do not print prompts.",
+    "output_format": "Print the requested answer to standard output. Separate multiple values with a single space; use newlines for multiple rows/groups as shown in the sample output. Do not print labels or explanatory text.",
+    "explanation": "Apply the relevant backtracking technique to the input. The sample demonstrates the required output format and ordering.",
+    "time_limit": 2,
+    "memory_limit": 131072,
+    "test_cases": [
+      {
+        "input_data": "4 7\n2 3 6 7",
+        "expected_output": "2 2 3\n7",
+        "is_hidden": false,
+        "points": 10,
+        "sequence": 0
+      }
+    ]
+  }
+]
